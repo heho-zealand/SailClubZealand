@@ -38,6 +38,15 @@ namespace SailClubZealand
             }
 
             // Constructor
+            public Member()
+            {
+                FirstName = string.Empty;
+                LastName = string.Empty;
+                Address = string.Empty;
+                Phone = string.Empty;
+                Email = string.Empty;
+            }
+
             public Member(int id, string firstName,
                           string lastName, string address,
                           string phone, string email,
